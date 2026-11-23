@@ -1,0 +1,74 @@
+[
+  {
+    "slug":"website-design-nigeria","label":"Business website design",
+    "title":"Website Design for Businesses in Nigeria",
+    "description":"Get a mobile-friendly business website that helps customers find your services, see your work and contact you. Website design by MetroDEVOPS.",
+    "intro":"Give customers one place to understand what you do, see evidence of your work and reach you. We design websites for Nigerian businesses around the step you want customers to take, from requesting a quote to browsing a product catalogue.",
+    "sections":[["What goes into a small business website?","A typical site starts with clear service or product pages, project photos or a portfolio, contact details and a way to enquire. We agree which information customers need before they call, send a message or place an order."],["Do I need a new site or a redesign?","If you already have a website, we start by reviewing it on mobile and testing what happens when someone tries to contact you. That helps decide which pages to keep, improve or rebuild."],["What should I send for a website quote?","Send your business type, the products or services you want to promote, your current website if you have one, and the main action you want visitors to take. Features, content and support requirements determine the scope."]],
+    "related":["ecommerce-website-development-nigeria","local-seo-services-nigeria","how-much-does-a-website-cost-in-nigeria"]
+  },
+  {
+    "slug":"ecommerce-website-development-nigeria","label":"Online stores",
+    "title":"E-commerce Website Development in Nigeria",
+    "description":"Build a mobile-friendly online store with product listings, checkout and order workflows designed for your Nigerian business.",
+    "intro":"Give customers a clear path from finding a product to placing an order. MetroDEVOPS builds catalogues and online stores around how your team takes payments, manages stock and fulfils orders.",
+    "sections":[["Do I need a catalogue or a full online store?","A catalogue helps customers browse and enquire if your team confirms stock or prices manually. A full store can use a cart, checkout and payment integration when products, pricing and delivery rules are ready."],["What do I need before accepting orders?","Prepare product names, prices, photos, options such as size and colour, and delivery or pickup details. Decide who checks orders, updates stock and handles changes or refunds."],["Can an online store accept payments or WhatsApp orders?","We can scope either path. Payment integration depends on the provider and your account setup. WhatsApp ordering is an option when customers need to confirm availability or delivery before paying."]],
+    "related":["whatsapp-ordering-nigeria","website-design-nigeria","custom-business-dashboards-nigeria"]
+  },
+  {
+    "slug":"local-seo-services-nigeria","label":"Local SEO and Google Maps",
+    "title":"Local SEO and Google Business Profile Help in Nigeria",
+    "description":"Help customers discover your business on Google through clearer service pages, local SEO, sitemap checks and Google Business Profile support.",
+    "intro":"Make it easier for people searching for your services to find the right page and contact you. MetroDEVOPS helps Nigerian businesses improve the website and business information that appear in Google Search and Maps.",
+    "sections":[["What is included in a local SEO project?","We review your service pages, locations, business details, internal links and Search Console setup. We use your actual services and coverage to prioritise the pages that answer real customer searches."],["Can you help with my Google Business Profile?","We can help review the business name, hours, categories, website, contact details and services. You’ll need access to the profile and may need to complete Google’s verification for your business."],["How do I know whether SEO is working?","We check that Google can discover the pages, then track impressions, clicks and the enquiries your site receives. Share your site and priority services so we can review the best starting point."]],
+    "related":["website-design-nigeria","how-to-get-my-business-on-google-nigeria","website-maintenance-nigeria"]
+  },
+  {
+    "slug":"whatsapp-ordering-nigeria","label":"WhatsApp ordering",
+    "title":"WhatsApp Ordering Systems for Businesses in Nigeria",
+    "description":"Set up a WhatsApp ordering flow that sends your team the items, quantities and delivery details it needs to confirm a customer order.",
+    "intro":"Turn messages like “I want this” into enquiries your team can act on. MetroDEVOPS can connect a product catalogue or order form to a WhatsApp conversation with the order details already filled in.",
+    "sections":[["What details can the customer send?","A product order can carry the selected items, options, quantities and pickup or delivery preference. For services, the form can gather the date, location and requirements before handing off to WhatsApp."],["Do I need the WhatsApp Business Platform?","A basic click-to-chat ordering flow can use your business number. Automatic replies, notifications or shared inbox connections may need a supported platform and approved messaging setup."],["How can my team manage WhatsApp orders?","Agree who confirms availability, sends the final total and records payment and fulfilment. If orders are getting lost across chats, we can discuss a shared tracker or dashboard."]],
+    "related":["ecommerce-website-development-nigeria","business-process-automation-nigeria","custom-business-dashboards-nigeria"]
+  },
+  {
+    "slug":"business-process-automation-nigeria","label":"Business process automation",
+    "title":"Business Process Automation Services in Nigeria",
+    "description":"Streamline enquiries, order processing, reminders and reporting with automation built around how your team works.",
+    "intro":"Spend less time copying enquiries, chasing routine updates or assembling the same report. MetroDEVOPS helps map the workflow and connect the tools your team uses.",
+    "sections":[["What business processes can I automate first?","Start with predictable, recurring work such as logging quote requests, routing bookings, reminding staff about overdue orders or pulling a weekly summary. We map triggers, exceptions and who should step in when something needs judgment."],["Can you work with systems I already use?","Share the forms, spreadsheets, inboxes, dashboards or other apps in the workflow. We check integration and access options before deciding what can be connected."],["How do I know if an automation is worth it?","Tell us how often the work happens, how long it takes and where mistakes typically occur. We can compare that baseline against processing time and exception handling after launch."]],
+    "related":["whatsapp-ordering-nigeria","custom-business-dashboards-nigeria","website-maintenance-nigeria"]
+  },
+  {
+    "slug":"custom-business-dashboards-nigeria","label":"Custom business dashboards",
+    "title":"Custom Business Dashboard Development in Nigeria",
+    "description":"Build a dashboard that helps your team track enquiries, orders, stock or project progress from a shared view.",
+    "intro":"Give the people doing the work a dependable view of what needs attention. We build dashboards for day-to-day business operations, from tracking jobs and orders to reviewing branch activity.",
+    "sections":[["What should my dashboard show first?","Start with information the team acts on every day. A sales lead might need overdue follow-ups, while operations might need orders awaiting dispatch and items nearing low stock."],["Can different team members have different access?","We define who can view, edit or approve records. For example, someone packing orders may need delivery details and order status, while managers need access to summaries and exports."],["Can I start with data in spreadsheets?","Share your existing columns, how often records are updated and which file is the source of truth. We can discuss using the current data, improving its structure or importing it into a new system."]],
+    "related":["business-process-automation-nigeria","ecommerce-website-development-nigeria","website-maintenance-nigeria"]
+  },
+  {
+    "slug":"website-maintenance-nigeria","label":"Website maintenance",
+    "title":"Website Maintenance and Support in Nigeria",
+    "description":"Get help with website updates, broken links, domain or hosting changes, and ongoing technical support from MetroDEVOPS.",
+    "intro":"Keep the website customers rely on up to date. Contact MetroDEVOPS when you need to change services or products, fix a broken contact link, check a domain issue or plan ongoing support.",
+    "sections":[["Can you maintain a website another developer built?","Share the live URL, the platform if you know it and what you need changed. We review the available hosting and source access before quoting."],["What can a maintenance plan include?","Examples include updating content, checking contact forms, reviewing broken links and coordinating hosting or domain changes. We agree the frequency, tasks and response arrangements in advance."],["Do you offer website handover and training?","Yes. We can discuss a handover covering access, common updates and which changes are better handled with technical help. Tell us who will maintain the site internally."]],
+    "related":["website-design-nigeria","local-seo-services-nigeria","business-process-automation-nigeria"]
+  },
+  {
+    "slug":"how-much-does-a-website-cost-in-nigeria","label":"Website costs in Nigeria",
+    "title":"How Much Does a Website Cost in Nigeria?",
+    "description":"Understand what affects the price of a business website in Nigeria and what to send to get an itemised quote.",
+    "intro":"Website quotes depend on what the business needs the site to do. Compare the work involved in showing your services, selling products online or managing an operational process before choosing a package.",
+    "sections":[["Which features change the cost?","A page that lists services and collects enquiries has a different scope from a catalogue with checkout, delivery logic or a staff dashboard. Content writing, product uploads and integration work can also affect the total."],["What should I check for recurring costs?","Ask which charges cover domain renewal, hosting, email, payment processing or third-party apps. Get clarity on what the handover includes and whether later updates are billed separately."],["How can I get a usable quote?","Share a short description of your business, two or three priority features, any content you already have and your timeline. Ask for an itemised scope so you can compare the same work across proposals."]],
+    "related":["website-design-nigeria","ecommerce-website-development-nigeria","website-maintenance-nigeria"]
+  },
+  {
+    "slug":"how-to-get-my-business-on-google-nigeria","label":"Getting your business on Google",
+    "title":"How Can I Get My Business on Google in Nigeria?",
+    "description":"Learn what to check when your Nigerian business cannot be found on Google Search or Google Maps, and where to start.",
+    "intro":"Your website in Google Search and your business profile on Google Maps have different setup steps. Start by checking both for the exact business name, then review how customers are likely to search for the service.",
+    "sections":[["How can I check if Google knows about my website?","Use Search Console’s URL Inspection for the homepage and important service pages. Check that the address loads, matches the sitemap and is available for crawling."],["How do I get a profile on Google Maps?","If your business is eligible, claim or create its Google Business Profile. Enter the actual business details and complete the verification method Google offers. Keep contact and opening hours up to date."],["Why does my site appear for the name but not the service?","Brand and service searches use different signals. Review whether your service pages explain what you offer, the areas you serve and how to enquire. Use Search Console to see whether those pages earn impressions for relevant searches."]],
+    "related":["local-seo-services-nigeria","website-design-nigeria","how-much-does-a-website-cost-in-nigeria"]
+  }
+]

@@ -122,3 +122,26 @@ button { font: inherit; }
 .project-live-preview .project-open { background: #fff; color: #102a3a; }
 .project-url { display: inline-flex; align-items: center; gap: 6px; margin: 0 0 12px; color: var(--blue); font-size: 12px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere; }
 @media (max-width: 760px) { .project-live-preview { height: 220px; min-height: 220px; } }
+
+.growth-panel { padding: clamp(22px, 4vw, 40px); border: 1px solid rgba(118,183,212,.35); border-radius: 12px; background: #163742; color: #fff; box-shadow: 0 24px 60px rgba(4,19,28,.25); }
+.growth-panel h2 { font: 800 clamp(23px, 3vw, 34px)/1.2 'Manrope', sans-serif; margin-bottom: 18px; }
+.growth-panel a { display: flex; justify-content: space-between; gap: 12px; border-top: 1px solid rgba(255,255,255,.19); padding: 15px 0; color: #fff; font-weight: 600; text-decoration: none; }
+.growth-panel a:last-child { padding-bottom: 0; }
+.growth-panel a:hover, .growth-panel a span { color: #9ddfc9; }
+.approach-card { min-height: auto; }
+.business-links { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr)); list-style: none; padding: 0; margin: 0; }
+.business-links a { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 100%; padding: 17px 20px; border: 1px solid var(--line); border-radius: 7px; background: #fff; color: var(--navy); font-weight: 700; text-decoration: none; }
+.business-links a:hover { border-color: var(--blue); color: var(--blue); }
+.business-links span { color: var(--blue); }
+.question-heading { margin: 28px 0 12px; }
+.business-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 8px clamp(12px, 3vw, 32px); margin-left: auto; }
+.business-nav a { color: var(--navy); font-size: 14px; }
+.business-hero { padding: clamp(58px, 9vw, 106px) 0; background: #153740; color: #fff; }
+.business-hero h1 { font: 800 clamp(34px, 6vw, 68px)/1.08 'Manrope', sans-serif; max-width: 850px; }
+.business-hero p { max-width: 660px; margin: 22px 0 28px; color: #e3f0f2; font-size: 18px; }
+.business-content { display: grid; gap: 32px; padding-top: 50px; padding-bottom: 48px; }
+.business-content section { max-width: 760px; }
+.business-content h2, .business-related h2 { margin-bottom: 12px; font: 800 clamp(22px, 4vw, 30px)/1.2 'Manrope', sans-serif; }
+.business-content p { color: #3f545e; line-height: 1.7; }
+.business-related { padding-bottom: 52px; }
+@media (max-width: 420px) { .business-nav { gap: 6px 12px; } .business-nav a { font-size: 12px; } }
