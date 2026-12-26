@@ -11,8 +11,8 @@ test('the agency homepage keeps the original portfolio and customer contact', as
   assert.match(html, /index,follow/);
   assert.match(html, /wa.me\/2349163197774/);
   assert.doesNotMatch(html, /data-hub-site|metrodevopshub\.vercel\.app/);
-  assert.equal((html.match(/class="project-card"/g) || []).length, 4);
-  for (const name of ['August Products', 'Mobzenox', 'Genesis Autos', 'Gabs Furniture &amp; Interiors']) {
+  assert.equal((html.match(/class="project-card"/g) || []).length, 5);
+  for (const name of ['August Products', 'Mobzenox', 'Genesis Autos', 'Gabs Furniture &amp; Interiors', 'M-DROP']) {
     assert.ok(html.includes(name));
   }
   assert.match(await readFile('dist/google4c96045a9eeb1116.html', 'utf8'), /google-site-verification/);
